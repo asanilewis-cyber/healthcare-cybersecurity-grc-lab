@@ -34,8 +34,8 @@ The project combines technical security assessments with healthcare regulatory c
 ## Project Progress
 
 - [x] Day 1: Initial infrastructure verification
-- [ ] Day 2: Asset inventory
-- [ ] Day 3: Risk assessment
+- [x] Day 2: Asset inventory
+- [x] Day 3: Risk assessment
 - [ ] Day 4: HIPAA compliance assessment
 - [ ] Day 5: NIST CSF 2.0 assessment
 - [ ] Day 6: Third-party vendor risk management
