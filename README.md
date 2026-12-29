@@ -37,7 +37,7 @@ The project combines technical security assessments with healthcare regulatory c
 - [x] Day 2: Asset inventory
 - [x] Day 3: Risk assessment
 - [x] Day 4: HIPAA compliance assessment
-- [ ] Day 5: NIST CSF 2.0 assessment
+- [x] Day 5: NIST CSF 2.0 assessment
 - [ ] Day 6: Third-party vendor risk management
 - [ ] Day 7: Security policies and access controls
 - [ ] Day 8: Incident response tabletop exercise
