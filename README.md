@@ -38,7 +38,7 @@ The project combines technical security assessments with healthcare regulatory c
 - [x] Day 3: Risk assessment
 - [x] Day 4: HIPAA compliance assessment
 - [x] Day 5: NIST CSF 2.0 assessment
-- [ ] Day 6: Third-party vendor risk management
+- [x] Day 6: Third-party vendor risk management
 - [ ] Day 7: Security policies and access controls
 - [ ] Day 8: Incident response tabletop exercise
 - [ ] Day 9: Internal audit and remediation
@@ -54,7 +54,14 @@ The project combines technical security assessments with healthcare regulatory c
 - Active Directory auditing
 - PowerShell
 - Technical documentation
-
+- Third-Party Risk Management (TPRM)
+- Vendor security due diligence
+- Inherent and residual risk assessment
+- Vendor security gap analysis
+- Corrective action and remediation tracking
+- SOC 2 Type II evidence review methodology
+- HIPAA BAA applicability assessment
+- Executive risk reporting
 ## Professional Certifications
 
 - CompTIA Security+
